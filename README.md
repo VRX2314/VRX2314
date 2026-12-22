@@ -1,6 +1,6 @@
 <h1 align="left">Hello 🙌 I am Vansh 👋</h1>
 
-Currently Active on my Work Profile: <a href="[https://github.com/VRX-Work?tab=overview&from=2024-10-01&to=2024-10-31](https://github.com/Vansh-Prodigal)">Vansh-Prodigal</a>
+Currently Active on my Work Profile: <a href="https://github.com/Vansh-Prodigal">Vansh-Prodigal</a>
 
 ###
 
