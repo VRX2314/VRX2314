@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="Vansh Shah. He's busy. His agent isn't. Call Alt at vanshshah.dev">
+<style>
+  .breathe{transform-origin:680px 150px;animation:b 6s ease-in-out infinite}
+  .dot{animation:d 2.4s ease-in-out infinite}
+  @keyframes b{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.04);opacity:1}}
+  @keyframes d{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion: reduce){.breathe,.dot{animation:none}}
+</style>
+<defs>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8f6bff"/><stop offset=".45" stop-color="#4f8cff"/><stop offset="1" stop-color="#3ee0b0"/>
+  </linearGradient>
+  <linearGradient id="rib" x1="0" x2="1">
+    <stop offset="0" stop-color="#000" stop-opacity="0.035"/>
+    <stop offset=".35" stop-color="#000" stop-opacity="0"/>
+    <stop offset=".85" stop-color="#fff" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0.3"/>
+  </linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+  <filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff"/></linearGradient>
+  <mask id="glass"><rect x="420" width="440" height="300" fill="url(#fade)"/></mask>
+  <clipPath id="card"><rect width="860" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="860" height="300" fill="#f6f6f9"/>
+  <g class="breathe">
+    <circle cx="680" cy="150" r="112" fill="none" stroke="url(#ring)" stroke-width="44" opacity="0.6050000000000001" filter="url(#haze)"/>
+    <circle cx="680" cy="150" r="112" fill="none" stroke="url(#ring)" stroke-width="10" opacity="1" filter="url(#soft)"/>
+  </g>
+  <g mask="url(#glass)"><rect x="420" y="0" width="14" height="300" fill="url(#rib)"/><rect x="434" y="0" width="14" height="300" fill="url(#rib)"/><rect x="448" y="0" width="14" height="300" fill="url(#rib)"/><rect x="462" y="0" width="14" height="300" fill="url(#rib)"/><rect x="476" y="0" width="14" height="300" fill="url(#rib)"/><rect x="490" y="0" width="14" height="300" fill="url(#rib)"/><rect x="504" y="0" width="14" height="300" fill="url(#rib)"/><rect x="518" y="0" width="14" height="300" fill="url(#rib)"/><rect x="532" y="0" width="14" height="300" fill="url(#rib)"/><rect x="546" y="0" width="14" height="300" fill="url(#rib)"/><rect x="560" y="0" width="14" height="300" fill="url(#rib)"/><rect x="574" y="0" width="14" height="300" fill="url(#rib)"/><rect x="588" y="0" width="14" height="300" fill="url(#rib)"/><rect x="602" y="0" width="14" height="300" fill="url(#rib)"/><rect x="616" y="0" width="14" height="300" fill="url(#rib)"/><rect x="630" y="0" width="14" height="300" fill="url(#rib)"/><rect x="644" y="0" width="14" height="300" fill="url(#rib)"/><rect x="658" y="0" width="14" height="300" fill="url(#rib)"/><rect x="672" y="0" width="14" height="300" fill="url(#rib)"/><rect x="686" y="0" width="14" height="300" fill="url(#rib)"/><rect x="700" y="0" width="14" height="300" fill="url(#rib)"/><rect x="714" y="0" width="14" height="300" fill="url(#rib)"/><rect x="728" y="0" width="14" height="300" fill="url(#rib)"/><rect x="742" y="0" width="14" height="300" fill="url(#rib)"/><rect x="756" y="0" width="14" height="300" fill="url(#rib)"/><rect x="770" y="0" width="14" height="300" fill="url(#rib)"/><rect x="784" y="0" width="14" height="300" fill="url(#rib)"/><rect x="798" y="0" width="14" height="300" fill="url(#rib)"/><rect x="812" y="0" width="14" height="300" fill="url(#rib)"/><rect x="826" y="0" width="14" height="300" fill="url(#rib)"/><rect x="840" y="0" width="14" height="300" fill="url(#rib)"/><rect x="854" y="0" width="14" height="300" fill="url(#rib)"/></g>
+  <circle class="dot" cx="654" cy="149" r="3.5" fill="#3ee0b0"/>
+  <text x="664" y="154" style="font:500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.08em;fill:#6a6c78">ALT · ONLINE</text>
+</g>
+<rect x=".5" y=".5" width="859" height="299" rx="20" fill="none" stroke="#e2e3ea"/>
+<text x="44" y="70" style="font:500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.1em;fill:#6a6c78">VANSHSHAH.DEV</text>
+<text x="42" y="132" style="font:600 50px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;letter-spacing:-.035em;fill:#14151b">Vansh Shah</text>
+<text x="44" y="168" style="font:400 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#6a6c78">He's busy. His agent isn't.</text>
+<rect x="44" y="200" width="118" height="46" rx="23" fill="#14151b"/>
+<text x="103" y="229" text-anchor="middle" style="font:600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#ffffff">Call Alt</text>
+<rect x="174.5" y="200.5" width="91" height="45" rx="22.5" fill="none" stroke="#e2e3ea" stroke-width="1.5"/>
+<text x="220" y="229" text-anchor="middle" style="font:500 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#14151b">Text</text>
+</svg>
